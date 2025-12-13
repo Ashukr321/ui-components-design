@@ -1,0 +1,37 @@
+.input_style {
+  width : 100%;
+  height: auto;
+
+  label {
+    font-weight   : 600;
+    font-size     : 18px;
+    line-height   : 30px;
+    display       : block;
+    margin-top: 10px;
+    text-transform: capitalize;
+
+    span {
+      color: red;
+    }
+  }
+
+  input {
+    width: 100%;
+    height: 50px;
+    padding: 4px 10px;
+    font-size: 16px;
+    outline: none;
+    border: 1.5px solid #333;
+    border-radius:4px;
+    -webkit-border-radius:4px;
+    -moz-border-radius:4px;
+    -ms-border-radius:4px;
+    -o-border-radius:4px;
+}
+  
+
+  input[type="number"] {
+    appearance: textfield;
+  }
+
+}

@@ -18,7 +18,7 @@ const Button = ({
   isLoading = false,
   loader_text = "Loading...",
   onClick,
-  second_ClassName,
+  second_class,
   backgroundColor,
   color,
   ...props
@@ -27,7 +27,7 @@ const Button = ({
   return (
     <button
       type={type}
-      className={`${classes.button} ${classes[variant]} ${classes[size]} ${second_ClassName}`}
+      className={`${classes.button} ${classes[variant]} ${classes[size]} ${second_class}`}
       style={{ width, padding, height, borderRadius, border, backgroundColor, color }}
       disabled={disabled || isLoading}
       onClick={onClick}
@@ -67,7 +67,7 @@ Button.propTypes = {
   onClick: PropTypes.func,
   backgroundColor: PropTypes.string,
   color: PropTypes.string,
-  second_ClassName: PropTypes.string,
+  second_class: PropTypes.string,
 };
 
 export default Button;
